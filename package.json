@@ -1,6 +1,6 @@
 {
   "name": "fraudz-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official Fraudz MCP server for AI assistants (Claude, Cursor, VS Code and others): check leads, IPs and visits for AI bots, fake leads and click fraud. Connects to the Fraudz remote MCP endpoint.",
   "keywords": [
     "mcp",

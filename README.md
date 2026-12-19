@@ -92,6 +92,7 @@ followed by the full result as JSON.
 
 - Docs: https://fraudz.io/docs/#mcp
 - Client libraries: [Python](https://github.com/fraudz-io/fraudz-python) · [PHP](https://github.com/fraudz-io/fraudz-php) · [Node.js](https://github.com/fraudz-io/fraudz-nodejs)
+- News: [@fraudz_io on X](https://x.com/fraudz_io)
 - Support: hello@fraudz.io · Security reports: security@fraudz.io
 
 MIT licensed. Made by [Fraudz](https://fraudz.io).
