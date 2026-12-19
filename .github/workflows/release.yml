@@ -41,5 +41,6 @@ jobs:
           if npm view "fraudz-mcp@$VERSION" version >/dev/null 2>&1; then
             echo "fraudz-mcp@$VERSION is already on npm: nothing to publish"
           else
-            npm publish --access public
+            # Staged: the release waits for approval on npmjs.com (direct publishing is off for this publisher).
+            npm stage publish --access public
           fi
