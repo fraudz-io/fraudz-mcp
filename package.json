@@ -1,0 +1,71 @@
+{
+  "name": "fraudz-mcp",
+  "version": "0.1.0",
+  "description": "Official Fraudz MCP server for AI assistants (Claude, Cursor, VS Code and others): check leads, IPs and visits for AI bots, fake leads and click fraud. Connects to the Fraudz remote MCP endpoint.",
+  "keywords": [
+    "mcp",
+    "model context protocol",
+    "mcp server",
+    "fraudz",
+    "fraud detection",
+    "bot detection",
+    "ai bot detection",
+    "fake leads",
+    "lead validation",
+    "click fraud",
+    "ip reputation",
+    "claude",
+    "cursor",
+    "ai agents"
+  ],
+  "homepage": "https://fraudz.io/docs/#libraries",
+  "bugs": {
+    "url": "https://github.com/fraudz-io/fraudz-mcp/issues",
+    "email": "hello@fraudz.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fraudz-io/fraudz-mcp.git"
+  },
+  "mcpName": "io.github.fraudz-io/fraudz-mcp",
+  "license": "MIT",
+  "author": "Fraudz <hello@fraudz.io> (https://fraudz.io)",
+  "type": "module",
+  "bin": {
+    "fraudz-mcp": "dist/index.js"
+  },
+  "main": "./dist/bridge.js",
+  "types": "./dist/bridge.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/bridge.d.ts",
+      "default": "./dist/bridge.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.2.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
